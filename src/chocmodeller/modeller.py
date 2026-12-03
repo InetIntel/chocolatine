@@ -188,7 +188,7 @@ class ChocModeller(object):
         lastts = fetched.last_valid_index()
         firstts = fetched.first_valid_index()
 
-        if lastts - firstts < pd.Timedelta(self.arimahistory, units="seconds") * 0.95:
+        if lastts - firstts < pd.Timedelta(self.arimahistory, unit="seconds") * 0.95:
             print("Fetched history for series '%s' does not cover full time period" % (received['fqid']))
             return None
 
